@@ -1,0 +1,4 @@
+DNI,Nombre,Apellidos,Email,PasswordHash,Telefono,FechaRegistro,Activo
+00000001,Usuario,Demo Uno,demo1@example.com,4b6c0b3a23e6e69ce5568c723449b7221e5ecac6748b57b79e30a8f708067bf4,900000001,2025-06-12_00:00:00,1
+00000002,Usuario,Demo Dos,demo2@example.com,4b6c0b3a23e6e69ce5568c723449b7221e5ecac6748b57b79e30a8f708067bf4,900000002,2025-06-12_00:00:00,1
+00000003,Usuario,Demo Tres,demo3@example.com,4b6c0b3a23e6e69ce5568c723449b7221e5ecac6748b57b79e30a8f708067bf4,900000003,2025-06-12_00:00:00,1
